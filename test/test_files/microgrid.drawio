@@ -237,10 +237,10 @@
     </root></mxGraphModel>
   </diagram>
 </mxfile>
-<!-- 18:12: mismatched input 'start' expecting IDENT -->
+<!-- 18:12: mismatched input 'start' -->
 <!-- 22:52: no viable alternative at input 'at start' -->
-<!-- 22:52: mismatched input 'start' expecting {'{', '(', '[', ']', 'on', '.', 'true', 'false', 'undecided', 'undefined', 'time', 'trim', 'sum', 'when', 'integrate', 'duration', 'tick', 'element', 'terminate', 'evaluate', 'if', 'new', 'and', '*', '+', '-', '/', 'with', 'master', 'filter', '<=', '<', '>=', '>', '<>', 'par', '==', 'pre', 'not', 'card', 'or', '^', 'mod', 'exp', 'log', 'log10', 'cos', 'acos', 'sin', 'asin', IDENT, ITERATOR, USER_KEYWORD, STRING, UNSIGNED_NUMBER} -->
-<!-- 68:4: extraneous input 'Operator' expecting {'}', 'parameter', 'alias', 'forbid', 'fixed', 'Integer', 'Real', 'Boolean', 'String', 'Clock', 'Set', 'Period', 'Periods', 'Event', 'Requirement', IDENT, LINE_COMMENT} -->
-<!-- 68:22: extraneous input 'isSupervising' expecting ']' -->
-<!-- 68:37: mismatched input '=' expecting {'Integer', 'Real', 'Boolean', 'String', 'Clock', 'Set', 'Period', 'Periods', 'Event', 'Requirement', IDENT, USER_KEYWORD} -->
-<!-- 73:2: mismatched input 'class' expecting <EOF> -->
+<!-- 22:52: mismatched input 'start' -->
+<!-- 68:4: extraneous input 'Operator' -->
+<!-- 68:22: extraneous input 'isSupervising' -->
+<!-- 68:37: mismatched input '=' -->
+<!-- 73:2: mismatched input 'class' -->
