@@ -81,7 +81,8 @@ npm test
 ```
 
 compares the diagram of each `test/test_files/*.crml` with the `.drawio` file next to it, syntax
-errors included (as comments at the end). After an intended change, `node test/run.mjs --update`
+errors included (as comments at the end, without the list of expected tokens, which changes with every
+new keyword of the grammar). After an intended change, `node test/run.mjs --update`
 rewrites the expected files; check the difference before committing it.
 
 ## Caveats

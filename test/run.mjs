@@ -14,7 +14,9 @@ for (const name of fs.readdirSync(dir).filter((f) => f.endsWith('.crml')).sort()
   const expectedFile = path.join(dir, name.replace(/\.crml$/, '.drawio'));
   const { xml, errors } = crmlToDrawio(fs.readFileSync(path.join(dir, name), 'utf-8'),
                                        { link: `crml:///${name}` });
-  const result = xml + errors.map((e) => `\n<!-- ${e.line}:${e.column}: ${e.message.replace(/--/g, '- -')} -->`).join('');
+  // The list of expected tokens is left out of the messages: its order follows
+  // the token numbers, which change whenever the grammar gets a new keyword.
+  const result = xml + errors.map((e) => `\n<!-- ${e.line}:${e.column}: ${e.message.replace(/ expecting .*$/s, '').replace(/--/g, '- -')} -->`).join('');
   if (update) {
     fs.writeFileSync(expectedFile, result + '\n');
     console.log(`updated ${path.basename(expectedFile)}`);
